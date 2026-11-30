@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#11100e">
+  <title>Maison Noire — A dining experience by MORROWAY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">M.</span><span>MAISON NOIRE<small>DINING, REDEFINED</small></span></a>
+  <nav><a href="#experience">Experience</a><a href="#menu">The Menu</a><a href="#story">Our Story</a></nav>
+  <button class="cart-trigger" id="openCart">Your order <span id="cartCount">0</span></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-shade"></div>
+    <div class="hero-content"><p class="eyebrow">AN EXTRAORDINARY TABLE AWAITS</p><h1>Make room<br>for <em>remarkable.</em></h1>
+      <p class="hero-copy">Seasonal ingredients. Thoughtful craft. An experience worth slowing down for.</p>
+      <a class="gold-button" href="#menu">Explore the menu <span>↗</span></a>
+      <div class="hero-note"><span class="gold-line"></span> A LITTLE MORE THAN DINNER</div>
+    </div>
+    <div class="hero-side">EST. WITH INTENTION <span>✳</span> MADE TO BE REMEMBERED</div>
+  </section>
+  <section class="intro section-wrap" id="experience"><p class="eyebrow">THE ART OF GATHERING</p><h2>Beautifully considered.<br><em>Unforgettable by nature.</em></h2><p>From the first pour to the final course, every detail has a place. Discover a menu shaped by the season and made for the moments in between.</p></section>
+  <section class="menu-section section-wrap" id="menu">
+    <div class="section-heading"><div><p class="eyebrow">A TASTE OF MAISON NOIRE</p><h2>The <em>menu.</em></h2></div><p>Thoughtfully sourced. Carefully prepared.<br>Always worth another look.</p></div>
+    <div class="category-tabs" id="categoryTabs"></div>
+    <div class="menu-grid" id="menuGrid"><div class="loading">Preparing the menu…</div></div>
+  </section>
+  <section class="quote-band" id="story"><p class="eyebrow">MORE THAN A MEAL</p><h2>Come for the flavour.<br><em>Stay for the feeling.</em></h2><p>Good food brings us together. Great food gives us a reason to linger.</p></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">M.</span><span>MAISON NOIRE<small>DINING, REDEFINED</small></span></a><p>Designed with intention. Served with soul.</p><span class="footer-credit">A MORROWAY RESTAURANT OS EXPERIENCE</span></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Your order">
+  <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your <em>order.</em></h2></div><button class="icon-button" id="closeCart" aria-label="Close cart">×</button></div>
+  <div id="cartLines" class="cart-lines"><p class="muted">Your table is waiting. Add something delicious.</p></div>
+  <div class="cart-summary"><div><span>Subtotal</span><strong id="subtotal">$0.00</strong></div><div><span>Delivery</span><strong id="deliveryFee">$0.00</strong></div><div class="total-line"><span>Total</span><strong id="grandTotal">$0.00</strong></div><button class="gold-button full" id="checkoutButton">Continue to checkout <span>↗</span></button><p class="fine-print">Secure demo checkout · No real payment is collected</p></div>
+</aside>
+
+<div class="modal-backdrop" id="checkoutModal">
+  <form class="checkout-modal" id="checkoutForm">
+    <div class="drawer-head"><div><p class="eyebrow">ALMOST THERE</p><h2>Complete your <em>order.</em></h2></div><button type="button" class="icon-button" id="closeCheckout">×</button></div>
+    <div class="form-grid"><label>Your name<input name="customer_name" required minlength="2" placeholder="Full name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label><label>Phone number<input name="phone" required placeholder="+1 555 000 0000"></label>
+      <label>How would you like it?<select name="order_type" id="orderType"><option value="pickup">Pickup</option><option value="delivery">Delivery</option></select></label>
+      <label class="address-field hidden">Delivery address<textarea name="address" rows="2" placeholder="Street, city, postal code"></textarea></label>
+      <label class="wide">Special request (optional)<textarea name="notes" rows="2" maxlength="1000" placeholder="Allergies or notes for our team"></textarea></label></div>
+    <div class="demo-notice">Demo payment: placing this order records a simulated payment only. No card details are requested.</div>
+    <p class="form-error" id="checkoutError"></p><button class="gold-button full" type="submit">Place my order <span>↗</span></button>
+  </form>
+</div>
+<div class="toast" id="toast"></div>
+<script src="/assets/app.js"></script>
+</body></html>
